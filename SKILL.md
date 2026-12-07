@@ -31,7 +31,7 @@ description: >-
 
 | 你正处于哪个阶段 / 遇到什么问题 | 必读手册 |
 |---|---|
-| 构思点击钩子、封面×标题 6 种零复读互补公式、真实证据 vs 广告海报感、反信息流配色、一/二阶封面 Slop 黑名单 | [references/click-psychology-packaging.md](references/click-psychology-packaging.md) |
+| 构思点击钩子、封面×标题 7 种零复读互补公式、反剧透异常包装、真实证据 vs 广告海报感、反信息流配色、一/二阶封面 Slop 黑名单 | [references/click-psychology-packaging.md](references/click-psychology-packaging.md) |
 | 字体情绪三轴解剖、三步吸色配色法、`100%:50%:25%` 字号阶梯、8 大无脸/露脸高转化视觉范式、锁壳换魂主页节奏 | [references/typography-color-layout.md](references/typography-color-layout.md) |
 | 四平台像素级禁区坐标、单源多画幅派生规则、三段式频道封面记忆模板、单变量 A/B 对照测试协议 | [references/platform-geometry-memory.md](references/platform-geometry-memory.md) |
 | AI 主体 + HTML/SVG/Headless Chrome 精准排字双引擎工程规范、`cover_qc.py` 机器门控与 0.5 秒独立冷眼盲测 | [references/dual-engine-and-qc.md](references/dual-engine-and-qc.md) |
@@ -42,7 +42,7 @@ description: >-
 
 ### Gate 1：包装先于作图（标题与封面「零复读」契约）
 动像素前，必须先定「封面 × 标题」双人配合，**严禁把标题原话复制贴上封面**：
-1. **明确分工**：封面负责 **0.3 秒情绪冲击 / 视觉证据 / 悬念悖论 / 极短直给痛点**；标题负责 **补充故事上下文、机制追问与搜索熟词**（6 种互补公式见 `click-psychology-packaging.md`）。
+1. **明确分工**：封面负责 **0.3 秒情绪冲击 / 视觉证据 / 悬念悖论 / 镜像考题 / 极短直给痛点**；标题负责 **补充故事上下文、机制追问与搜索熟词**（7 种互补公式见 `click-psychology-packaging.md`）。
 2. **反广告感自查**：先审视构图是否像精致对齐的 SaaS 广告横幅或企业汇报 PPT；若是，立刻换成**真实局部证据（放大单块 UI/营收屏/实拍奇观）+ 1 处明确视觉引导（红框/手绘弯箭头/虚线圈/眼神指向）**。
 3. **三件套极限克制**：整张封面只允许 **≤ 3 个视觉主角组件**（干净或压暗底场 + 1 个绝对视觉焦点 + 1 组压缩文字块），多出来的辅助卡片与小字说明一律删净。
 
